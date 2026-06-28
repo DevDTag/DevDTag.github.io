@@ -187,8 +187,13 @@
   <div class="container">
     <div class="section-label">// Work</div>
     <h2 class="section-title">Projects</h2>
-    <p class="section-desc">Current and upcoming work. More coming soon.</p>
-    <div class="project-grid" id="project-grid"></div>
+    <p class="section-desc">No active projects yet. Coming soon — stay tuned.</p>
+    <div class="project-grid" id="project-grid">
+      <div style="grid-column:1/-1; text-align:center; padding:60px 0; color:var(--text-dim);">
+        <div style="font-family:'JetBrains Mono',monospace; font-size:48px; color:var(--accent); margin-bottom:16px;">__</div>
+        <p style="font-size:18px;">No projects yet — first contribution incoming soon.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -231,9 +236,9 @@
     <div class="section-label">// Numbers</div>
     <h2 class="section-title">GitHub Stats</h2>
     <div class="stats">
-      <div class="stat-card"><div class="num">1</div><div class="label">Repositories</div></div>
-      <div class="stat-card"><div class="num">∞</div><div class="label">Potential</div></div>
-      <div class="stat-card"><div class="num">0→N</div><div class="label">Contributions Goal</div></div>
+      <div class="stat-card"><div class="num">0</div><div class="label">Active Projects</div></div>
+      <div class="stat-card"><div class="num">∞</div><div class="label">Ideas</div></div>
+      <div class="stat-card"><div class="num">0→N</div><div class="label">Contributions</div></div>
     </div>
   </div>
 </section>
@@ -245,26 +250,5 @@
   </div>
 </footer>
 
-<script>
-// Projects
-const projects = [
-  {name:"mapper",lang:"C++",desc:"Kernel driver mapping utility (kdmapper) — educational research project for Windows kernel exploration.",url:"https://github.com/DevDTag/mapper",stars:0},
-];
-
-const grid = document.getElementById('project-grid');
-projects.forEach(p => {
-  const card = document.createElement('div');
-  card.className = 'project-card';
-  card.innerHTML = `
-    <div class="lang">${p.lang}</div>
-    <h3>${p.name}</h3>
-    <p>${p.desc}</p>
-    <div class="footer">
-      <a href="${p.url}" target="_blank">View on GitHub ↗</a>
-    </div>
-  `;
-  grid.appendChild(card);
-});
-</script>
 </body>
 </html>
